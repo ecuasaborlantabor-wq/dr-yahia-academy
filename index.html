@@ -6,7 +6,7 @@
 <title>أكاديمية اللكنة الأمريكية | American Accent Academy</title>
 <meta name="description" content="تعلّم التحدث باللغة الإنجليزية بلكنة أمريكية واضحة وطبيعية من خلال دروس مباشرة عبر الإنترنت.">
 <style>
-:root{--navy:#101b3c;--blue:#2457d6;--gold:#ffbd45;--ink:#17213b;--muted:#65708a;--paper:#f5f7fc}
+:root{--navy:#101b3c;--blue:#2457d6;--gold:#ffbd45;--ink:#17213b;--muted:#65708a;--paper:#f5f7fc;--red:#a91f36}
 *{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.8}
 header{background:linear-gradient(125deg,#101b3c,#1d3f91);color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
 .brand{font-size:20px;font-weight:800}.brand span{color:var(--gold)}nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
@@ -17,17 +17,41 @@ h1{font-size:clamp(30px,5vw,52px);line-height:1.35;margin:8px 0 15px;color:var(-
 .btn{display:inline-block;background:var(--gold);color:#182344;padding:13px 25px;border-radius:12px;text-decoration:none;font-weight:bold;box-shadow:0 8px 22px #d5a33b44}
 .poster{width:100%;max-height:560px;object-fit:contain;border-radius:20px;box-shadow:0 18px 45px #17213b25;background:white}
 section{padding:55px 6%}.wrap{max-width:1100px;margin:auto}.section-title{text-align:center;font-size:30px;color:var(--navy);margin:0 0 10px}.sub{text-align:center;color:var(--muted);margin:0 auto 30px;max-width:700px}
+.promo{padding:24px 6% 48px;background:linear-gradient(180deg,#edf2ff,#f8f9fd)}
+.promo-card{max-width:1100px;margin:auto;overflow:hidden;position:relative;border:3px solid #e7c77e;border-radius:28px;background:linear-gradient(135deg,#fff8e9 0%,#fff 48%,#f4f6ff 100%);box-shadow:0 18px 45px #101b3c20}
+.promo-top{padding:28px 25px 18px;text-align:center;background:linear-gradient(115deg,#101b3c,#203f88);color:white;position:relative}
+.flagline{font-size:25px;letter-spacing:5px}.promo-kicker{font-size:14px;color:#ffdc8a;font-weight:700;margin-top:4px}
+.promo-title{font-size:clamp(29px,5vw,48px);line-height:1.3;margin:8px 0;color:white;font-weight:900}
+.promo-title span{color:#ffcf65}
+.promo-subtitle{font-size:clamp(17px,2.5vw,23px);font-weight:800;color:#fff2d1}
+.promo-ribbon{display:inline-block;background:var(--red);color:#fff;padding:9px 25px;border:2px solid #f2d28a;border-radius:12px;font-size:clamp(19px,3vw,27px);font-weight:900;margin-top:13px;box-shadow:0 7px 18px #6c132b33}
+.promo-body{padding:25px 26px 28px;text-align:center}
+.promo-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:4px 0 20px}
+.promo-benefit{background:#fff;border:1px solid #e7d5ae;border-radius:17px;padding:17px 10px;color:#27304b;font-weight:800;box-shadow:0 6px 18px #17213b0c}
+.promo-benefit .emoji{font-size:30px;display:block;line-height:1.4}.promo-benefit small{display:block;color:#65708a;font-weight:500;font-size:13px;margin-top:3px}
+.promo-online{background:#f7e8d4;border:1px solid #e7c77e;border-radius:16px;padding:14px 16px;font-weight:800;color:#762036;font-size:17px}
+.promo-bottom{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding:18px 20px;background:linear-gradient(110deg,#8f1830,#b82c43);color:white}
+.promo-bottom strong{font-size:22px}.promo-bottom .btn{background:#fff1cb;color:#68192b}
 .lesson{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;background:white;padding:24px;border-radius:22px;box-shadow:0 12px 35px #15254a12}
 .lesson img{width:100%;border-radius:15px;display:block}.lesson h2{color:var(--navy);font-size:26px}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.feature{background:white;border-radius:16px;padding:22px;text-align:center;box-shadow:0 8px 24px #15254a0d}.feature b{color:var(--blue);font-size:18px}
 .cta{background:var(--navy);color:white;text-align:center;border-radius:22px;padding:38px 20px}.cta h2{font-size:28px;margin:0 0 8px}.cta p{color:#dce5ff}
 footer{text-align:center;padding:24px;color:#778099;font-size:13px}
-@media(max-width:760px){.hero-inner,.lesson{grid-template-columns:1fr}.hero{padding-top:32px}.features{grid-template-columns:1fr}.poster{max-height:470px}nav{width:100%}}
+@media(max-width:760px){.hero-inner,.lesson{grid-template-columns:1fr}.hero{padding-top:32px}.features,.promo-benefits{grid-template-columns:1fr}.poster{max-height:470px}nav{width:100%}.promo-top{padding:22px 14px}.promo-body{padding:18px 14px}.promo-bottom{gap:10px}}
 </style></head>
 <body>
 <header><div class="brand">🎓 أكاديمية <span>اللكنة الأمريكية</span></div><nav><a href="#home">الرئيسية</a><a href="#lessons">الدروس</a><a href="#contact">التسجيل</a></nav></header>
 <main id="home">
 <div class="hero"><div class="hero-inner"><div><div class="eyebrow">طوّر لغتك… وتحدّث بثقة</div><h1>تعلّم اللكنة الأمريكية<br>بأسلوب واضح واحترافي</h1><p class="lead">دروس مباشرة عبر الإنترنت تساعدك على تحسين النطق، والاستماع، والطلاقة في التحدث باللغة الإنجليزية الأمريكية.</p><a class="btn" href="https://wa.me/213553677770?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%81%D9%8A%20%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D9%84%D9%83%D9%86%D8%A9%20%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9">سجّل عبر واتساب</a></div><img class="poster" src="poster.jpg" alt="ملصق أكاديمية اللكنة الأمريكية"></div></div>
+<section class="promo" aria-label="إعلان الأكاديمية"><div class="promo-card">
+<div class="promo-top"><div class="flagline">🇺🇸 ⭐ 🇺🇸</div><div class="promo-kicker">AMERICAN ACCENT ACADEMY</div><div class="promo-title">تحدّث الإنجليزية<br><span>بلكنة أمريكية طبيعية!</span></div><div class="promo-subtitle">American Accent + English Conversation</div><div class="promo-ribbon">تعلّم • تدرّب • تحدّث بثقة</div></div>
+<div class="promo-body"><div class="promo-benefits">
+<div class="promo-benefit"><span class="emoji">🗣️</span>تحسين النطق<small>أصوات ولكنة أمريكية أوضح</small></div>
+<div class="promo-benefit"><span class="emoji">💬</span>تطوير المحادثة<small>تعبير وطلاقة وثقة أكبر</small></div>
+<div class="promo-benefit"><span class="emoji">🎧</span>تقوية الاستماع<small>فهم الكلام اليومي بشكل أفضل</small></div>
+</div><div class="promo-online">💻 حصص مباشرة عبر الإنترنت — تعلّم من أي مكان</div></div>
+<div class="promo-bottom"><strong>جاهز تطوّر إنجليزيتك؟</strong><a class="btn" href="https://wa.me/213553677770?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B3">ابدأ التسجيل الآن</a></div>
+</div></section>
 <section id="lessons"><div class="wrap"><h2 class="section-title">تعلّم من أي مكان</h2><p class="sub">حصص تفاعلية عبر الكمبيوتر والإنترنت، مع تدريب عملي على المحادثة والنطق الأمريكي.</p><div class="lesson"><div><h2>دروس مباشرة وتفاعلية عبر الإنترنت</h2><p>تدرّب على مخارج الحروف، ونبرة الكلام، وربط الكلمات، والتعبيرات اليومية المستخدمة في الإنجليزية الأمريكية.</p><p>تعلّم خطوة بخطوة مع توجيه وممارسة مباشرة لتحسين ثقتك أثناء التحدث.</p></div><img src="lesson.jpg" alt="طالب يتابع درساً تفاعلياً في الإنجليزية الأمريكية عبر الكمبيوتر"></div><div class="features"><div class="feature">🗣️<br><b>تحسين النطق</b><br>تدريب على الأصوات واللكنة الأمريكية.</div><div class="feature">💻<br><b>تعليم عن بُعد</b><br>تابع دروسك من الكمبيوتر أو الهاتف.</div><div class="feature">🎯<br><b>ممارسة عملية</b><br>استماع ومحادثة وتطبيق مباشر.</div></div></div></section>
 <section id="contact"><div class="wrap"><div class="cta"><h2>ابدأ رحلتك نحو اللكنة الأمريكية</h2><p>راسلنا الآن لمعرفة تفاصيل الدروس والتسجيل.</p><a class="btn" href="https://wa.me/213553677770?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B3">تواصل معنا على واتساب</a></div></div></section>
 </main><footer>© أكاديمية اللكنة الأمريكية — جميع الحقوق محفوظة</footer></body></html>
